@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tank Library</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #171d17;
+    color: #e5e8dc;
+    font-family: Arial, sans-serif;
+}
+
+/* Верхняя часть */
+header {
+    background: linear-gradient(135deg, #263326, #111811);
+    text-align: center;
+    padding: 45px 20px;
+    border-bottom: 3px solid #71834b;
+}
+
+header h1 {
+    font-size: 45px;
+    letter-spacing: 5px;
+    color: #b6c58a;
+    text-transform: uppercase;
+}
+
+header p {
+    margin-top: 12px;
+    color: #a4aa98;
+    letter-spacing: 2px;
+}
+
+/* Меню */
+nav {
+    background: #293329;
+    padding: 17px;
+    text-align: center;
+}
+
+nav a {
+    color: #d7ddc7;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #a6c45b;
+}
+
+/* Главный экран */
+.hero {
+    min-height: 350px;
+    background:
+    linear-gradient(rgba(12,18,12,0.65), rgba(12,18,12,0.85)),
+    url("tanks_bg.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.hero h2 {
+    font-size: 36px;
+    color: #d2dfa7;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #e0e0d5;
+}
+
+/* Библиотека */
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 45px 20px;
+}
+
+.container h2 {
+    color: #b6c58a;
+    margin-bottom: 30px;
+    font-size: 28px;
+    text-align: center;
+}
+
+/* Карточки */
+.tank-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.tank {
+    background: #293329;
+    border: 1px solid #526047;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.tank:hover {
+    transform: translateY(-7px);
+    border-color: #a6c45b;
+    box-shadow: 0 5px 20px #0008;
+}
+
+.tank img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.tank h3 {
+    color: #c1d58c;
+    padding: 15px 15px 5px;
+}
+
+.tank p {
+    color: #b6bcae;
+    padding: 5px 15px 20px;
+    line-height: 1.5;
+}
+
+/* Подвал */
+footer {
+    background: #101610;
+    text-align: center;
+    padding: 25px;
+    color: #818b78;
+    border-top: 2px solid #526047;
+}
+
+@media(max-width: 600px) {
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>TANK LIBRARY</h1>
+    <p>THE WORLD OF ARMORED VEHICLES</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#library">Library</a>
+    <a href="#">history</a>
+    <a href="#">About the project</a>
+</nav>
+
+<section class="hero">
+    <h2>Welcome to the Tank Library</h2>
+    <p>Explore the history of legendary combat vehicles</p>
+</section>
+
+<section class="container" id="library">
+    <h2>TANK LIBRARY</h2>
+
+    <div class="tank-list">
+
+        <div class="tank">
+			<img class="game-unit_template-flag" alt="" src="https://static.encyclopedia.warthunder.com/unit_tooltip/country_germany.png">
+            <img src="https://static.encyclopedia.warthunder.com/images/germ_pzkpfw_vi_ausf_b_tiger_iih.png">
+            <h3>Heavy tanks</h3>
+            <p>History and features of heavy armored vehicles.</p>
+        </div>
+
+        <div class="tank">
+			<img class="game-unit_template-flag" alt="" src="https://static.encyclopedia.warthunder.com/unit_tooltip/country_ussr.png">
+            <img src="https://static.encyclopedia.warthunder.com/images/ussr_t_34_85_zis_53.png">
+            <h3>Medium tanks</h3>
+            <p>Tanks that combine firepower, protection and mobility.</p>
+        </div>
+
+        <div class="tank">
+			<img class="game-unit_template-flag" alt="" src="https://static.encyclopedia.warthunder.com/unit_tooltip/country_usa.png">
+            <img src="https://static.encyclopedia.warthunder.com/images/us_m18_hellcat.png">
+            <h3>Light tanks</h3>
+            <p>Light tanks have good mobility but poor armor.</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    © 2026 TANK LIBRARY | ALL RIGHTS RESERVED
+</footer>
+
+</body>
+</html>
